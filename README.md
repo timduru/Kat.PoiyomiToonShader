@@ -1,17 +1,21 @@
-# This is a modified version of the original Free Poiyomi Shader 9.0.x with added Furality Umbra/Sylva color structures support
+# This is a modified version of the original Free Poiyomi Shader 9.0.x with added Furality Somna/Umbra/Sylva color structures support.
 Please note that it is not an official Furality Luma Shader, so don't ask for support to Furality staff about it.
 
-The main goal is to bring Luma / Umbra support directly into the feature rich poiyomi shader for the reactive Furality Luma Zones and Gradients structures that are used to make the avatars react in the [Furality](https://furality.org/) convention's worlds.
+The main goal is to bring Furality luma support directly into the feature rich poiyomi shader for the reactive Furality Luma Zones and Gradients structures that are used to make the avatars react in the [Furality](https://furality.org/) convention's worlds.
 
-Since Furality Sylva, the Furality worlds are also audiolink compatible, so you could use a default Poiyomi shader and be "audio reactive" in their worlds too, but it'd react with the regular audiolink color themes
+Since Furality Sylva, the Furality worlds are also audiolink compatible and the luma structure have stayed the same so the shader should be compatible for upcoming furality years too :)
+
+Overall you could use a default Poiyomi shader and be "audio reactive" by using audiolink only in their worlds too, but it'd react with the regular audiolink color themes.
 To benefit from all the specific synchronized zones & gradients controlled by the Furality VJs for each DJ Set or in other non club Furality worlds, 
 the shader needs to specifically support them.
 
 This is what these shader modifications are doing :)
 
 
-# Latest KatUmbra shader: 
+# Latest shader: 
 Simply download the KatFuralityUmbra-PoiyomiToon-9.0.shader from the latest [Releases/Assets](https://github.com/timduru/Kat.PoiyomiToonShader/releases)
+
+While the name includes Umbra in it, note that since the luma structure has not changed , it is also compatible with Somna and *should* be compatible with upcoming Ultra. 
 
 
 # Requirements
