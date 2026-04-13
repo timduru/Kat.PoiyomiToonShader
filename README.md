@@ -15,7 +15,7 @@ This is what these shader modifications are doing :)
 # Latest shader: 
 Simply download the KatFuralityUmbra-PoiyomiToon-9.0.shader from the latest [Releases/Assets](https://github.com/timduru/Kat.PoiyomiToonShader/releases)
 
-While the name includes Umbra in it, note that since the luma structure has not changed , it is also compatible with Somna and *should* be compatible with upcoming Ultra. 
+While the name includes Umbra in it, note that since the luma structure have not changed , it is also compatible with Somna and *should* be compatible with upcoming Ultra. 
 
 
 # Requirements
